@@ -1,0 +1,39 @@
+# ===== 操作系统生成的文件 =====
+# Windows
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# ===== 编辑器 / IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+venv/
+.venv/
+env/
+.env
+
+# ===== Node.js =====
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# ===== 日志和临时文件 =====
+*.log
+*.tmp
+*.temp
+
+# ===== WorkBuddy 工作数据 =====
+.workbuddy/
